@@ -1,0 +1,15 @@
+le cadre 1 : 
+Position : X 14 / Y 25 
+Dimentsions : W 499 / H 159
+
+le cadre 2 : 
+Position : X 1040 / Y 411 
+Dimentsions : W 519 / H 222
+
+le cadre 3 : 
+Position : X 1040 / Y 676 
+Dimentsions : W 519 / H 221
+
+le cadre 4 : 
+Position : X 1045 / Y 938 
+Dimentsions : W 513.59 / H 319
